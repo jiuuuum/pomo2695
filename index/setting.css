@@ -1,0 +1,69 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fdf2f0;
+  font-family: "Segoe UI", "Malgun Gothic", sans-serif;
+}
+
+.setting-card {
+  width: 360px;
+  padding: 40px 32px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.setting-card h3 {
+  font-size: 20px;
+  color: #e05d44;
+  margin-bottom: 32px;
+}
+
+.setting-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.setting-form label {
+  text-align: left;
+  font-size: 14px;
+  color: #333333;
+}
+
+.setting-form input[type="number"] {
+  padding: 10px 12px;
+  border: 1px solid #e0d5d2;
+  border-radius: 10px;
+  font-size: 16px;
+  margin-bottom: 24px;
+}
+
+.setting-form input[type="number"]:focus {
+  outline: none;
+  border-color: #e05d44;
+}
+
+.btn-complete {
+  padding: 12px 0;
+  border: none;
+  border-radius: 10px;
+  background-color: #e05d44;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-complete:hover {
+  background-color: #c94c34;
+}
